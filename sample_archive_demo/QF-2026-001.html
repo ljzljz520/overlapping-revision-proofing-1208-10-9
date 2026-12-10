@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>留样 QF-2026-001</title>
+<style>
+:root { --old:#8a6d3b; --old-bg:#fcf8e3; --new:#3c763d; --new-bg:#dff0d8;
+        --del:#a94442; --del-bg:#f2dede; --ins:#31708f; --ins-bg:#d9edf7;
+        --first:#c0392b; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Serif CJK SC","Songti SC","SimSun",serif; margin:0;
+       background:#f4f5f7; color:#222; }
+header { background:#1f2d3d; color:#fff; padding:18px 28px; }
+header h1 { margin:0 0 6px; font-size:20px; }
+header .meta { font-size:13px; opacity:.85; font-family:ui-monospace,monospace; }
+.banner { margin:16px 28px; padding:12px 16px; border-radius:8px;
+          background:#fff8e1; border:1px solid #ffe082; font-size:15px; }
+.banner a { color:var(--first); font-weight:700; text-decoration:none; }
+.pages { padding:0 28px 40px; display:flex; flex-direction:column; gap:18px; }
+.page-row { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+            overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+.page-head { padding:8px 16px; background:#eef1f5; font-size:13px;
+             font-family:ui-monospace,monospace; color:#555;
+             display:flex; justify-content:space-between; }
+.columns { display:grid; grid-template-columns:1fr 1fr; }
+.column { padding:16px 18px; min-height:96px; line-height:2.1; font-size:20px;
+          word-break:break-all; white-space:pre-wrap; }
+.column.old { border-right:1px solid #e3e6ea; background:var(--old-bg); }
+.column.new { background:var(--new-bg); }
+.column .col-tag { display:block; font-size:12px; font-family:ui-monospace,monospace;
+                   color:#777; margin-bottom:8px; }
+.ch { border-radius:3px; padding:0 1px; }
+.ch.eq { color:#222; }
+.ch.replace-old, .ch.delete { background:var(--del-bg); color:var(--del);
+                               text-decoration:line-through; }
+.ch.replace-new, .ch.insert { background:var(--ins-bg); color:var(--ins);
+                               font-weight:700; }
+.ch.first-effective { outline:3px solid var(--first); outline-offset:1px;
+                      background:#ffd54f !important; color:#b71c1c !important;
+                      animation:pulse 1.2s ease-in-out 3; }
+@keyframes pulse { 0%,100%{ box-shadow:0 0 0 0 rgba(192,57,43,.5);}
+                   50%{ box-shadow:0 0 0 8px rgba(192,57,43,0);} }
+.legend { margin:0 28px 10px; font-size:13px; color:#555; }
+.legend span { display:inline-block; margin-right:14px; }
+.swatch { display:inline-block; width:12px; height:12px; border-radius:3px;
+          vertical-align:-1px; margin-right:4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>留样 QF-2026-001</h1>
+  <div class="meta">签发号 QF-2026-001 · 签发人 editor-wang
+    · 第七期校样·截止签发<br>
+    全文 7 字 · 2 页 · 哈希 05fa770cab93
+     · 截止点 CUTOFF-2026-001</div>
+</header>
+<main class="pages"><section class="page-row"><div class="page-head"><span>第 1 页</span><span>全局字位 0–4</span></div><div class="column new" style="border-right:none"><span class="ch eq" data-node="0" data-pos="0">春</span><span class="ch eq" data-node="1" data-pos="1">风</span><span class="ch eq" data-node="2" data-pos="2">又</span><span class="ch eq" data-node="3" data-pos="3">到</span></div></section><section class="page-row"><div class="page-head"><span>第 2 页</span><span>全局字位 4–7</span></div><div class="column new" style="border-right:none"><span class="ch eq" data-node="4" data-pos="4">江</span><span class="ch eq" data-node="5" data-pos="5">南</span><span class="ch eq" data-node="6" data-pos="6">岸</span></div></section></main>
+<script>
+window.addEventListener('load', function () {
+  var el = document.getElementById('first-effective-char');
+  if (el) { el.scrollIntoView({behavior:'smooth', block:'center'}); }
+});
+</script>
+</body>
+</html>
